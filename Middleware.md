@@ -55,4 +55,3 @@ else
 }
 ```
 Finalmente, si la petición fue exitosa, iteramos por la lista de personas obtenidas e imprimimos sus Ids a la consola.
-
