@@ -57,8 +57,38 @@ else
 Finalmente, si la petición fue exitosa, iteramos por la lista de personas obtenidas e imprimimos sus Ids a la consola.
 
 ## API Reference
-- ServicePersonas
-    - GetPersonas
-    - GetPersona
-    - DeletePersona
-    - SetPersona
+### ServicePersonas
+Es el servicio encargado de manejar las entidades de persona, contiene metodos para consulta, edicion, alta y baja de registros
+
+***
+
+### GetPersonas
+Obtiene la lista de personas y la guarda en la variable personas. Regresa un Enum de Error.
+```cs
+public Error GetPersonas(out List<Persona> personas);
+```
+
+***
+
+### GetPersona
+Obtiene un objeto persona correspondiente al personaId proporcionado. Regresa un Enum de Error.
+```cs
+public Error GetPersona(int personaId, out Persona persona);
+```
+
+***
+
+### DeletePersona
+Elimina el registro de la persona correpondiente al personaId proporcionado. Regresa un Enum de Error.
+```cs
+public Error DeletePersona(int personaId);
+```
+
+***
+
+### SetPersona
+Actualiza o crea un nuevo registro a partir del objeto Persona proporcionado. Regresa un Enum de Error.
+```cs
+public Error SetPersona(Persona persona, Boolean newPersona);
+```
+
